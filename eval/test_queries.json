@@ -1,0 +1,29 @@
+{
+  "description": "Starter golden set; replace placeholders with reviewed examples.",
+  "queries": [
+    {
+      "id": "single-hop-001",
+      "category": "single_hop",
+      "question": "What does the primary rule state?",
+      "expected_node_ids": [],
+      "required_node_ids": [],
+      "notes": "TODO: Add a source document and verified expected node IDs."
+    },
+    {
+      "id": "exception-001",
+      "category": "exception_or_conditional",
+      "question": "What exception applies to the primary rule?",
+      "expected_node_ids": [],
+      "required_node_ids": [],
+      "notes": "TODO: Link a rule to its exception using a REFERENCES edge."
+    },
+    {
+      "id": "multi-hop-001",
+      "category": "multi_hop",
+      "question": "How does the definition in the appendix affect the rule?",
+      "expected_node_ids": [],
+      "required_node_ids": [],
+      "notes": "TODO: Add a question requiring two or more document relationships."
+    }
+  ]
+}
